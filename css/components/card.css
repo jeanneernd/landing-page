@@ -1,0 +1,42 @@
+.card-row {
+  background: #141921;
+  border: 1px solid #1e2430;
+  border-radius: 5px;
+  margin-bottom: 16px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+.card-row-img {
+  width: 280px;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+
+.card-row-text {
+  padding: 20px 28px;
+}
+
+.card-row-text h3 {
+  font-size: 17px;
+  margin-bottom: 6px;
+}
+
+.card-row-text p {
+  font-size: 14px;
+  color: #888;
+  line-height: 1.6;
+}
+
+@media (max-width: 720px) {
+  .card-row {
+    flex-direction: column;
+  }
+
+  .card-row-img {
+    width: 100%;
+    height: 160px;
+  }
+}

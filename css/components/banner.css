@@ -1,0 +1,25 @@
+.banner {
+  background: #0d1117;
+  padding: 160px 40px 100px;
+  color: white;
+}
+
+.banner h1 {
+  font-size: 36px;
+  margin: 0 0 14px;
+  max-width: 500px;
+}
+
+.banner p {
+  color: #aaa;
+  font-size: 16px;
+  max-width: 480px;
+  margin: 0 0 24px;
+}
+
+@media (max-width: 720px) {
+  .banner {
+    padding: 100px 20px 60px;
+  }
+  .banner h1 { font-size: 26px; }
+}

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Echoa | Find music you actually like</title>
+    <meta name="description" content="Echoa uses AI to help you discover independent artists that match your taste.">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+
+    <div class="sidebar">
+      <div class="sidebar-logo">Echoa</div>
+      <ul>
+        <li><a href="#top">Home</a></li>
+        <li><a href="#artists">Artists</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#signup">Waitlist</a></li>
+      </ul>
+    </div>
+
+    <div class="page-content">
+
+      <div class="banner" id="top">
+        <h1>Stop listening to the same 30 songs</h1>
+        <p>Echoa learns what you like and finds you independent artists you've never heard of. Get out of your algorithm bubble for once.</p>
+        <a href="#signup" class="btn-main">Get early access</a>
+      </div>
+
+      <div class="section" id="artists">
+        <h2>Why independent artists?</h2>
+        <p class="section-intro">Streaming platforms push the same big names over and over. Tons of good artists get buried because they don't have a label or a marketing budget. We think that's dumb.</p>
+
+        <div class="card-row">
+          <img src="images/artist.jpg" alt="Independent artist" class="card-row-img">
+          <div class="card-row-text">
+              <h3>Actual people making music</h3>
+              <p>These are artists who write, produce, and release their own stuff. No label, no ghost writers, they do it themselves.</p>
+          </div>
+        </div>
+
+        <div class="card-row">
+          <img src="images/listeners.jpg" alt="Listeners" class="card-row-img">
+          <div class="card-row-text">
+            <h3>They need listeners</h3>
+            <p>Most indie artists have less than 5,000 monthly listeners. One playlist add can change their whole month.</p>
+          </div>
+        </div>
+
+        <div class="card-row">
+            <img src="images/fresh-sounds.jpg" alt="Fresh sounds" class="card-row-img">
+            <div class="card-row-text">
+              <h3>Fresh sounds</h3>
+              <p>When you stop listening to the top 50 you start finding genres and styles you didn't even know existed.</p>
+            </div>
+        </div>
+      </div>
+
+      <div class="section section-light" id="pricing">
+        <h2>Pick a plan</h2>
+        <p class="section-intro">Start free, upgrade whenever you want.</p>
+
+        <div class="price-row">
+          <div class="price-row-info">
+            <h3>Free</h3>
+            <p class="price">0$<span class="price-period"> / forever</span></p>
+          </div>
+          <ul class="price-row-features">
+            <li>5 recommendations per week</li>
+            <li>Basic taste profile</li>
+            <li>Spotify integration</li>
+          </ul>
+          <a href="#signup" class="btn-outline">Sign up</a>
+        </div>
+
+        <div class="price-row price-row-main">
+            <div class="price-row-info">
+              <h3>Pro</h3>
+              <p class="price">4.99$<span class="price-period"> / month</span></p>
+            </div>
+            <ul class="price-row-features">
+              <li>Unlimited recommendations</li>
+              <li>Advanced taste profile</li>
+              <li>Spotify + Apple Music</li>
+              <li>Early access to new features</li>
+            </ul>
+            <a href="#signup" class="btn-main">Get Pro</a>
+        </div>
+
+        <div class="price-row">
+          <div class="price-row-info">
+              <h3>Artist</h3>
+              <p class="price">Free<span class="price-period"> / for artists</span></p>
+          </div>
+          <ul class="price-row-features">
+              <li>Submit your music</li>
+              <li>See who listens to you</li>
+              <li>Listener analytics</li>
+          </ul>
+          <a href="#signup" class="btn-outline">Join as artist</a>
+        </div>
+      </div>
+
+      <div class="section section-dark" id="signup">
+        <h2 class="title-light">Get on the waitlist</h2>
+
+        <div class="signup-row">
+          <form class="signup-form">
+            <div class="form-fields">
+              <input type="text" placeholder="First name">
+              <input type="email" placeholder="Your email">
+              <select>
+                <option value="" disabled selected>What do you listen to most?</option>
+                <option>Pop</option>
+                <option>Hip-hop / Rap</option>
+                <option>Rock / Alternative</option>
+                <option>Electronic</option>
+                <option>R&B / Soul</option>
+                <option>Jazz</option>
+                <option>Classical</option>
+                <option>A bit of everything</option>
+              </select>
+            </div>
+            <input type="submit" value="Join the waitlist" class="btn-main">
+          </form>
+        </div>
+      </div>
+
+    </div>
+
+  </body>
+</html>
